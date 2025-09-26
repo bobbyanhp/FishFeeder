@@ -1,0 +1,10 @@
+{
+    "name": "bob/iot-project",
+    "authors": [
+        {
+            "name": "byanhp",
+            "email": "bobbyanhp@gmail.com"
+        }
+    ],
+    "require": {}
+}
