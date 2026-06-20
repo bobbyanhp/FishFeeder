@@ -4,31 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fish Feed</title>
-    <link rel="icon" type="image/png" href="../fish feed/assets/images/logo.png">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
     <link rel="stylesheet" href="dist/output.css" />
     <script src="https://kit.fontawesome.com/76e513ada2.js" crossorigin="anonymous"></script>
 </head>
 <body class="font-QuickSand bg-color-bg">
     <header class="w-full px-10 py-5 bg-white shadow-sm flex items-center justify-between fixed">
         <div class="flex items-center gap-[10px]">
-            <img class="w-8 h-8w-8" src="../../fish feed/assets/images/logo.png" alt="logo">
+            <img class="w-8 h-8w-8" src="assets/images/logo.png" alt="logo">
             <p class="text-md text-primary font-bold">X<span class="font-bold text-logo-color">Feeder</span></p>
         </div>
         <div class="">
         <a href="https://xirka.id/" target="_blank">
-            <img src="../../fish feed/assets/images/xooey.png" alt="Logo Tambahan" class="w-[80px] sm:w-[100px] block"/>
+            <img src="assets/images/xooey.png" alt="Logo Tambahan" class="w-[80px] sm:w-[100px] block"/>
         </a>
         </div>
     </header>
     <main>
         <section class="w-full h-screen flex px-5 items-center justify-center">
-            <form action="../../fish feed/controllers/LoginController.php" method="post" class="w-[90%] p-10 bg-white rounded-[16px] shadow-md flex flex-col justify-between gap-5 sm:w-[70%] md:w-[50%] lg:w-[35%]">
+            <form action="controllers/LoginController.php" method="post" class="w-[90%] p-10 bg-white rounded-[16px] shadow-md flex flex-col justify-between gap-5 sm:w-[70%] md:w-[50%] lg:w-[35%]">
                 <h1 class="font-bold text-2xl text-center text-primary">LOGIN</h1>
                 <div class="w-full">
                     <label class="font-medium text-sm text-primary" for="username">Username</label>
-                    <input class="w-full p-3 border-b-[1px] border-slate-200 font-light text-sm focus:outline-none mb-5" type="text" name="username" id="username" placeholder="Enter your username" require>
-                    <!-- <label class="font-medium text-sm text-primary" for="password">Password</label> -->
-                    <!-- <input class="w-full p-3 border-b-[1px] border-slate-200 font-light text-sm focus:outline-none" type="password" name="password" id="password" placeholder="Enter your password" require> -->
+                    <input class="w-full p-3 border-b-[1px] border-slate-200 font-light text-sm focus:outline-none mb-5" type="text" name="username" id="username" placeholder="Enter your username" required>
+                    <label class="font-medium text-sm text-primary" for="password">Password</label>
+                    <input class="w-full p-3 border-b-[1px] border-slate-200 font-light text-sm focus:outline-none" type="password" name="password" id="password" placeholder="Enter your password" required>
                 </div>
                 <button class="py-3 bg-primary rounded-[4px] font-bold text-lg text-white hover:bg-color-hover" type="submit">LOGIN</button>
             </form>
@@ -45,7 +45,7 @@
 
     <?php
         if (isset($_GET['loginFailed']) && $_GET['loginFailed'] === 'true') {
-            echo '<script src="../../iot-project/assets/js/modalfailed.js"></script>';
+            echo '<script src="assets/js/modalfailed.js"></script>';
             echo '<script>showModalFailed();</script>';
         }
     ?>

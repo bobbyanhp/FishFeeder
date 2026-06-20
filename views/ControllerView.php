@@ -75,7 +75,7 @@ if (!isset($_SESSION['AdminID']) || empty($_SESSION['AdminID'])) {
         </div>
         <div class="">
             <a href="https://xirka.id/" target="_blank">
-              <img src="../../fish feed/assets/images/xooey.png" alt="Logo Tambahan" class="w-[80px] sm:w-[100px] block"/>
+              <img src="../assets/images/xooey.png" alt="Logo Tambahan" class="w-[80px] sm:w-[100px] block"/>
             </a>
         </div>
       </header>

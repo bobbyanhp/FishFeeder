@@ -1,7 +1,7 @@
 <?php
 
-require_once '../config/connection.php';
-include '../models/AdminModel.php';
+require_once __DIR__ . '/../config/connection.php';
+require_once __DIR__ . '/../models/AdminModel.php';
 
 class LoginController {
 
@@ -10,7 +10,7 @@ class LoginController {
         $connection = $dbConnection->getConnection();
 
         // Menggunakan prepared statement untuk menghindari SQL Injection
-        $stmt = $connection->prepare("SELECT * FROM admin WHERE Username=? OR Password=?");
+        $stmt = $connection->prepare("SELECT * FROM admin WHERE Username=? AND Password=?");
         $stmt->bind_param("ss", $username, $password);
 
         // Menjalankan prepared statement
@@ -26,7 +26,7 @@ class LoginController {
 
             // Menyimpan informasi sesi
             $_SESSION['AdminID'] = $userData['AdminID'];
-            $_SESSION['username'] = $userData['username'];
+            $_SESSION['username'] = $userData['Username'];
 
             $dbConnection->closeConnection();
             return true;
@@ -40,8 +40,8 @@ class LoginController {
 
 // Memeriksa apakah permintaan datang dari formulir login
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $username = $_POST['username'];
-    $password = $_POST['password'];
+    $username = trim($_POST['username'] ?? '');
+    $password = $_POST['password'] ?? '';
 
     $adminObject = new Admin($username, $password);
     

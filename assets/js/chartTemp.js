@@ -6,7 +6,7 @@ const selectedYear = document.querySelector("#yearSelector");
 const fetchDataAndUpdateChartTemp = () => {
   const valueSelected = selectedYear.value;
 
-  fetch(`http://localhost/iot-project/api/get_temp.php?year=${valueSelected}`)
+  fetch(`../api/get_temp.php?year=${valueSelected}`)
     .then((response) => {
       if (!response.ok) {
         throw new Error(`HTTP error! Status: ${response.status}`);

@@ -1,13 +1,15 @@
 <?php
 
-class DatabaseConnection {
+class DatabaseConnection
+{
     private $host = 'localhost';
     private $user = 'root';
     private $password = '';
-    private $database = 'iot-project';
+    private $database = 'fishfeeder_db';
     private $connection;
 
-    public function __construct() {
+    public function __construct()
+    {
         $this->connection = new mysqli($this->host, $this->user, $this->password, $this->database);
 
         if ($this->connection->connect_error) {
@@ -15,15 +17,15 @@ class DatabaseConnection {
         }
     }
 
-    public function getConnection() {
+    public function getConnection()
+    {
         return $this->connection;
     }
 
-    public function closeConnection() {
+    public function closeConnection()
+    {
         if ($this->connection) {
             $this->connection->close();
         }
     }
 }
-
-?>

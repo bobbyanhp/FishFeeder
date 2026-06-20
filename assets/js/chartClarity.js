@@ -9,7 +9,7 @@ const fetchDataAndUpdateChartClarity = () => {
   const valueSelected = selectedYearClarity.value;
 
   fetch(
-    `http://localhost/iot-project/api/get_clarity.php?year=${valueSelected}`
+    `../api/get_clarity.php?year=${valueSelected}`
   )
     .then((response) => {
       if (!response.ok) {

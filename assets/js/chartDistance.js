@@ -6,7 +6,7 @@ const selectedYearDistance = document.querySelector("#yearSelectorDistance");
 const fetchDataAndUpdateChartDistance = () => {
   const valueSelected = selectedYearDistance.value;
 
-  fetch(`http://localhost/iot-project/api/get_distance.php?year=${valueSelected}`)
+  fetch(`../api/get_distance.php?year=${valueSelected}`)
     .then((response) => {
       if (!response.ok) {
         throw new Error(`HTTP error! Status: ${response.status}`);
